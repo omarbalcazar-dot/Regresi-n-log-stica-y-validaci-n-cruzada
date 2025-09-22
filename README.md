@@ -18,8 +18,8 @@ Interpretación. Interpreto los coeficientes (signo y magnitud) y sus Odds Ratio
 
 La actividad va de 3 documentos:
 
-Reporte ipynb[Act2.1.ipynb]
+[Reporte ipynb](Act2.1.ipynb)
 
-Reporte html[Act2.1.html]
+[Reporte html](Act2.1.html)
 
-Reporte pib_turismo[pib_turismo.csv]
+[Reporte pib_turismo](pib_turismo.csv)
