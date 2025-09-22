@@ -1,4 +1,4 @@
-# Regresi-n-log-stica-y-validaci-n-cruzada
+# Regresion logistica y validacion cruzada
 
 Base de datos: trabajo con pib_turismo del INEGI, ya limpiada y lista para modelar. Organizo el notebook con una celda por punto y uso Markdown para explicar cada paso y su salida.
 
@@ -18,3 +18,8 @@ Interpretación. Interpreto los coeficientes (signo y magnitud) y sus Odds Ratio
 
 La actividad va de 3 documentos:
 
+Reporte ipynb[Act2.1.ipynb]
+
+Reporte html[Act2.1.html]
+
+Reporte pib_turismo[pib_turismo.csv]
