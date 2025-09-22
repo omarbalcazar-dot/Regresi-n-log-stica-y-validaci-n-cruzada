@@ -16,3 +16,5 @@ ROC y AUC. Grafico la curva ROC con las probabilidades de test y reporto la AUC.
 
 Interpretación. Interpreto los coeficientes (signo y magnitud) y sus Odds Ratios para explicar cómo cada variable de pib_turismo (INEGI, limpio) afecta la probabilidad de la clase positiva.
 
+La actividad va de 3 documentos:
+
